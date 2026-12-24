@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(max-width: 520px) and (prefers-reduced-motion: reduce)" srcset="./assets/header-mobile-still.svg"><source media="(max-width: 520px)" srcset="./assets/header-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.svg"><img src="./assets/header.svg" width="100%" align="top" alt=""></picture><br>Saito Minoru</h1>
+<h1 align="center"><picture><source media="(max-width: 520px) and (prefers-reduced-motion: reduce)" srcset="./assets/header-mobile-still.svg"><source media="(max-width: 520px)" srcset="./assets/header-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.svg"><img src="./assets/header.svg" width="100%" align="top" alt=""></picture><br><picture><source media="(max-width: 520px)" srcset="./assets/name-mobile.svg"><img src="./assets/name.svg" align="top" alt="SAITO Minoru"></picture></h1>
 
 <p align="center">
 Master’s student at the <strong>Institute of Science Tokyo</strong><br>
