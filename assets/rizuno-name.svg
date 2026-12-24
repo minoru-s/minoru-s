@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="44" role="img" aria-labelledby="t">
+<title id="t">Rizuno</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+  text{font-size:19px;fill:var(--ink);font-weight:650;letter-spacing:-.35px;transform:translateY(30px)}
+  .arrow{transform:translate(76px,23px)}
+  @media(max-width:160px){text{font-size:15px;letter-spacing:-.2px;transform:translateY(29px)}.arrow{transform:translate(60px,23px) scale(.8)}}
+  @media(max-width:108px){.arrow{display:none}text{font-size:14px}}
+ </style>
+<text>Rizuno</text><path class="arrow" d="M-5 5 5-5M-4-5h9v9" fill="none" stroke="var(--accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

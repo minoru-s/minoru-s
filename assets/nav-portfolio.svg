@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="54" role="img" aria-labelledby="title">
+<title id="title">Portfolio</title>
+<defs>
+ <style>
+  :root{--surface:#f4f9fa;--end:#eff6f8;--edge:none;--text:#345768;--icon:#387986;--accent:#4dabaa;--arrow:#6b959f}
+  @media (prefers-color-scheme:dark){:root{--surface:#102330;--end:#112e3d;--edge:#2e5365;--text:#e6f6f9;--icon:#7cd7d2;--accent:#30b9b0;--arrow:#83b9c4}}
+  .glyph{transform:translate(29px,26.5px)}
+  .caption{transform:translate(50px,32px);font:650 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.2px;fill:var(--text)}
+  @media (prefers-color-scheme:light){.caption{font-weight:600}}
+  .arrow{transform:translate(-26px,26.5px)}
+  @media(max-width:153px){
+   .arrow{display:none}
+   .glyph{transform:translate(-37px,26.5px) scale(.94)}
+   .caption{text-anchor:middle;transform:translate(14px,32px);font-size:15px}
+   .origin{transform:translateX(50%)}
+  }
+  @media(max-width:125px){
+   .glyph{transform:translate(0,17.5px) scale(.85)}
+   .caption{transform:translate(0,41.5px);font-size:13px}
+  }
+  @media(max-width:73px){.caption{font-size:11.5px}}
+  @media(max-width:59px){.caption{font-size:10px}}
+ </style>
+ <linearGradient id="face" x1="0" y1="0" x2="1" y2=".45"><stop stop-color="var(--surface)"/><stop offset="1" stop-color="var(--end)"/></linearGradient>
+</defs>
+<rect x="2%" y="2.5" width="96%" height="48" rx="12" fill="url(#face)" stroke="var(--edge)"/>
+<g class="origin">
+ <g class="glyph" fill="none" stroke="var(--icon)" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path fill="var(--accent)" stroke="none" d="m0-10 11 5.8L0 1.5l-11-5.7Z"/><path d="m-10.4.5 10.4 5.4L10.4.5M-10.4 5.2 0 10.6l10.4-5.4"/></g>
+ <text class="caption">Portfolio</text>
+</g>
+<svg x="100%" overflow="visible" width="1" height="1"><path class="arrow" d="M-5 5 5-5M-4-5h9v9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="var(--arrow)"/></svg>
+</svg>

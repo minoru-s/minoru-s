@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="44" role="img" aria-labelledby="t">
+<title id="t">Source code</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+ text{font-weight:550;font-size:13px;fill:var(--link)}
+ .tag{transform:translate(-90px,9px)}
+ @media(max-width:93px){.tag{transform:translate(-34px,9px)}rect{width:34px}path{transform:translateX(-3px)}text{display:none}}
+</style>
+<svg x="100%" width="1" height="1" overflow="visible"><g class="tag">
+ <rect y="1" width="90" height="28" rx="9" fill="var(--soft)"/>
+ <path d="m16 11-4 4 4 4m8-8 4 4-4 4m-5 2 3-12" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+ <text x="36" y="19.5">Source</text></g></svg>
+</svg>

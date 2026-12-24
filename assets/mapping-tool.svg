@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="64" role="img" aria-labelledby="t">
+<title id="t">Mapping Plus — View GPS heatmaps, remove outliers and merge backups.</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+  .icon{transform:translate(0,10px)}
+  .words{transform:translate(61px,0)}
+  text{font-size:14px;fill:var(--copy)}
+  .name{font-size:16px;font-weight:650;letter-spacing:-.2px;fill:var(--ink);transform:translateY(25px)}
+  .arrow{transform:translate(116px,19px) scale(.86)}
+  .tiny{display:none}
+  @media(max-width:450px){
+   .icon{transform:translate(0,11px) scale(.88)}
+   .words{transform:translate(51px,0)}
+   .wide{display:none}.tiny{display:inline}
+   .name{font-size:14px;transform:translateY(16px)}
+   .arrow{transform:translate(103px,10px) scale(.75)}
+   text{font-size:12.5px}
+  }
+  @media(max-width:245px){
+   text{font-size:11.8px}
+   .icon{transform:translate(0,10px) scale(.75)}
+   .words{transform:translate(40px,0)}
+  }
+ </style>
+<g class="icon"><svg width="44" height="44" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="6" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55b6ff"/>
+      <stop offset="0.5" stop-color="#0a84ff"/>
+      <stop offset="1" stop-color="#0066dc"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <path d="M13 18.5 25 14l14 5 12-4.5v31L39 49l-14-5-12 4.5v-30Z"
+    fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M25 14v30m14-25v30" fill="none" stroke="#fff" stroke-width="3.5"/>
+  <circle cx="45.5" cy="19" r="10" fill="#0066dc" stroke="#fff" stroke-width="2.5"/>
+  <path d="M45.5 14v10m-5-5h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</g>
+ <g class="words">
+  <text class="name">Mapping Plus</text>
+  <path class="arrow" d="M-5 5 5-5M-4-5h9v9" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="wide"><text y="47">View GPS heatmaps, remove outliers and merge backups.</text></g><g class="tiny"><text y="36">View GPS heatmaps, remove</text><text y="53">outliers and merge backups.</text></g>
+ </g>
+</svg>

@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Refresh the public-repository activity block in the profile README."""
+"""Refresh only the small list of recently pushed public repositories."""
 
 from __future__ import annotations
 
 import json
 import os
-from datetime import datetime
 from html import escape
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -15,112 +14,62 @@ README = Path(__file__).resolve().parents[1] / "README.md"
 START = "<!-- recent:start -->"
 END = "<!-- recent:end -->"
 
-# Verified icons from the deployed applications themselves. Immutable commit URLs
-# keep the profile stable even if a favicon is replaced later.
-DEPLOYED_APPS = {
-    "pdf-injection-detector": {
-        "url": "https://minoru-s.github.io/pdf-injection-detector/",
-        "icon": "https://raw.githubusercontent.com/minoru-s/pdf-injection-detector/c8759bee71dca21fdd13bafbe78426c850a0b2cc/public/icon-192.png",
-        "label": "PDFender",
-    },
-    "portfolio": {
-        "url": "https://minoru-s.github.io/portfolio/en/",
-        "icon": "https://raw.githubusercontent.com/minoru-s/portfolio/f53efcdd7689cc64a44bfe802b5bffcedc596c5c/portfolio-src/public/favicon.svg",
-        "label": "portfolio",
-    },
-    "mapping-plus": {
-        "url": "https://minoru-s.github.io/mapping-plus/",
-        "icon": "https://raw.githubusercontent.com/minoru-s/mapping-plus/6aadb5e0671f8060e4f0d73613f972c8bddcd61d/favicon.svg",
-        "label": "Mapping Plus",
-    },
-    "pdf-raster-exporter": {
-        "url": "https://minoru-s.github.io/pdf-raster-exporter/",
-        "icon": "https://raw.githubusercontent.com/minoru-s/pdf-raster-exporter/f979de41eaba53a4e78ba3af6ed8546a948a13d9/public/apple-touch-icon.png",
-        "label": "PDF Raster Exporter",
-    },
+# Prefer product names over repository slugs and potentially stale descriptions.
+LABELS = {
+    "3dgs": "3DGS Lab",
+    "availability-calendar": "Availability Calendar",
+    "bib-generator": "BibGenerator",
+    "curved-scan": "CurveScan",
+    "mapping-plus": "Mapping Plus",
+    "mocap": "Mocap Plus",
+    "pdf-injection-detector": "PDFender",
+    "pdf-raster-exporter": "PDF Raster Exporter",
+    "portfolio": "Portfolio",
+    "timer": "Focus Timer",
+    "video-shrinker": "Video Shrinker",
+    "voice-transcriber": "Rizuno",
+    "yurutask": "YuruTask",
 }
 
 
 def fetch_repositories() -> list[dict]:
     request = Request(
-        f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated",
+        f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=pushed",
         headers={
             "Accept": "application/vnd.github+json",
             "User-Agent": f"{USERNAME}-profile-readme",
-            **(
-                {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"}
-                if os.environ.get("GITHUB_TOKEN")
-                else {}
-            ),
         },
     )
+    if token := os.environ.get("GITHUB_TOKEN"):
+        request.add_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=20) as response:
-        repositories = json.load(response)
-
-    return [
-        repo
-        for repo in repositories
-        if not repo["fork"]
-        and not repo["archived"]
-        and repo["name"] != USERNAME
-    ][:4]
-
-
-def clean(value: str | None) -> str:
-    return escape((value or "Public project").replace("\n", " ").strip())
+        return json.load(response)
 
 
 def render(repositories: list[dict]) -> str:
-    rows = ["<table>"]
-
-    for repo in repositories:
-        updated = datetime.fromisoformat(
-            repo["updated_at"].replace("Z", "+00:00")
-        ).strftime("%Y-%m-%d")
-        name = escape(repo["name"])
-        repo_url = escape(repo["html_url"], quote=True)
-        description = clean(repo.get("description"))
-        app = DEPLOYED_APPS.get(repo["name"])
-
-        if app:
-            app_url = escape(app["url"], quote=True)
-            icon_url = escape(app["icon"], quote=True)
-            label = escape(app["label"], quote=True)
-            icon = (
-                f'<a href="{app_url}"><img src="{icon_url}" width="48" '
-                f'height="48" alt="Open {label}"></a>'
-            )
-            action = (
-                f'<br><a href="{app_url}"><img src="./assets/status-live-v1.svg" '
-                f'height="24" alt="Launch live app"></a>'
-            )
-        else:
-            icon = "<sub>REPO</sub>"
-            action = ""
-
-        rows.extend(
-            [
-                "<tr>",
-                f'<td width="72" align="center">{icon}</td>',
-                f'<td><strong><a href="{repo_url}">{name}</a></strong><br>'
-                f"<sub>{description}</sub>{action}</td>",
-                f'<td width="105" align="right"><sub>UPDATED</sub><br>'
-                f"<code>{updated}</code></td>",
-                "</tr>",
-            ]
-        )
-
-    rows.append("</table>")
-    return "\n".join(rows)
+    links = []
+    for repo in sorted(repositories, key=lambda r: r["pushed_at"] or "", reverse=True):
+        name = repo["name"]
+        if (
+            repo["private"] or repo["fork"] or repo["archived"]
+            or name == USERNAME or not repo["pushed_at"]
+        ):
+            continue
+        label = escape(LABELS.get(name, name))
+        links.append(f'<a href="https://github.com/{USERNAME}/{escape(name)}">{label}</a>')
+        if len(links) == 4:
+            break
+    if not links:
+        raise RuntimeError("No public projects returned. Keeping the previous list.")
+    return "<sub>Recently updated &nbsp; · &nbsp; " + " &nbsp; · &nbsp; ".join(links) + "</sub>"
 
 
 def main() -> None:
     readme = README.read_text(encoding="utf-8")
-    if START not in readme or END not in readme:
-        raise RuntimeError("README activity markers are missing")
-
-    before, remainder = readme.split(START, 1)
-    _, after = remainder.split(END, 1)
+    if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(START) > readme.index(END):
+        raise RuntimeError("Invalid README activity markers")
+    before = readme.split(START)[0]
+    after = readme.split(END)[1]
     block = f"{START}\n{render(fetch_repositories())}\n{END}"
     README.write_text(f"{before}{block}{after}", encoding="utf-8")
 

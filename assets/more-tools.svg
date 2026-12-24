@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="34" role="img" aria-labelledby="t">
+<title id="t">More tools</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+ text{fill:var(--link);font-size:12px;font-weight:650;letter-spacing:1.4px}
+</style>
+<defs><linearGradient id="rule"><stop stop-color="var(--line)"/><stop offset="1" stop-color="var(--line)" stop-opacity=".22"/></linearGradient></defs>
+<text y="21.5">MORE TOOLS</text>
+<path d="m108 11 1.5 4.5L114 17l-4.5 1.5L108 23l-1.5-4.5L102 17l4.5-1.5Z" fill="var(--accent)" opacity=".63"/>
+<rect x="123" width="100%" height="1" y="16.5" fill="url(#rule)"/>
+</svg>

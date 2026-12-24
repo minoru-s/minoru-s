@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="58" role="img" aria-labelledby="t">
+<title id="t">Rizuno — Transcribe Japanese and English speech and export subtitles in your browser.</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+  text{font-size:14px;fill:var(--copy)}
+  .medium,.small{display:none}
+  @media(max-width:304px){.wide{display:none}.medium{display:inline}text{font-size:13px}}
+  @media(max-width:194px){.medium{display:none}.small{display:inline}text{font-size:12.5px}}
+  @media(max-width:139px){text{font-size:11.7px}}
+ </style>
+<g class="wide"><text y="16">Transcribe Japanese and English speech</text><text y="37">and export subtitles in your browser.</text></g><g class="medium"><text y="13">Transcribe Japanese and</text><text y="31">English speech and export</text><text y="49">subtitles in your browser.</text></g><g class="small"><text y="13">Transcribe Japanese</text><text y="31">or English speech</text><text y="49">and export subtitles.</text></g>
+</svg>

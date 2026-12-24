@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="58" role="img" aria-labelledby="t">
+<title id="t">Mocap Plus — Replay robot motion in 3D and measure jumps from OptiTrack CSV files.</title>
+<style>
+ :root{--ink:#183a4d;--copy:#435968;--accent:#237f87;--link:#366a77;--soft:#f0f7f8;--line:#c4dde2}
+ @media (prefers-color-scheme:dark){:root{--ink:#e0eff5;--copy:#acc1ce;--accent:#61c7c2;--link:#94c9d0;--soft:#102532;--line:#284859}}
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+
+  text{font-size:14px;fill:var(--copy)}
+  .medium,.small{display:none}
+  @media(max-width:304px){.wide{display:none}.medium{display:inline}text{font-size:13px}}
+  @media(max-width:194px){.medium{display:none}.small{display:inline}text{font-size:12.5px}}
+  @media(max-width:139px){text{font-size:11.7px}}
+ </style>
+<g class="wide"><text y="16">Replay robot motion in 3D and measure</text><text y="37">jumps from OptiTrack CSV files.</text></g><g class="medium"><text y="13">Replay robot motion in 3D</text><text y="31">and measure jumps from</text><text y="49">OptiTrack CSV files.</text></g><g class="small"><text y="13">Replay 3D motion</text><text y="31">and measure jumps</text><text y="49">from OptiTrack CSVs.</text></g>
+</svg>

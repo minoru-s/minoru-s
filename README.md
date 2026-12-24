@@ -1,125 +1,40 @@
-<a href="#saito-minoru"><img src="./assets/profile-hero-v3.svg" width="100%" alt="Abstract liquid-glass header"></a>
-
-<h1 align="center">Saito Minoru</h1>
+<h1 align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.svg"><img src="./assets/header.svg" width="100%" align="top" alt=""></picture><br>Saito Minoru</h1>
 
 <p align="center">
-R&amp;D engineer and master's student at the <strong>Institute of Science Tokyo</strong><br>
-Haptics / VR / AR · Robotics · Browser-native research tools
+Master’s student at the <strong>Institute of Science Tokyo</strong><br>
+Simulation · Robotics
 </p>
 
 <p align="center">
-<a href="https://minoru-s.github.io/portfolio/en/"><img src="./assets/link-portfolio-v2.svg" height="64" alt="Portfolio — selected work"></a>
-<a href="https://www.linkedin.com/in/minoru-s"><img src="./assets/link-linkedin-v2.svg" height="64" alt="LinkedIn — connect"></a>
-<a href="https://github.com/minoru-s?tab=repositories"><img src="./assets/link-repositories-v2.svg" height="64" alt="Repositories — browse source"></a>
+<a href="https://minoru-s.github.io/portfolio/en/"><img src="./assets/nav-portfolio.svg" width="25%" alt="Portfolio"></a>
+<a href="https://minoru-s.github.io/portfolio/en/research/"><img src="./assets/nav-research.svg" width="25%" alt="Research"></a>
+<a href="https://www.linkedin.com/in/minoru-s"><img src="./assets/nav-linkedin.svg" width="25%" alt="LinkedIn"></a>
 </p>
 
-<a href="#recent-activity"><img src="./assets/section-flow-cyan-v1.svg" width="100%" alt=""></a>
+<p align="center">
+<a href="https://minoru-s.github.io/mocap/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mocap-cover-night.svg"><img src="./assets/mocap-cover.svg" width="47%" alt="Mocap Plus"></picture></a>&emsp;<a href="https://kotonote.availability-calendar.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rizuno-cover-night.svg"><img src="./assets/rizuno-cover.svg" width="47%" alt="Rizuno"></picture></a><br>
+<a href="https://minoru-s.github.io/mocap/"><img src="./assets/mocap-name.svg" width="34%" alt="Mocap Plus ↗"></a><a href="https://github.com/minoru-s/mocap" title="Mocap Plus source code"><img src="./assets/code-link.svg" width="13%" alt="Mocap Plus source code"></a>&emsp;<a href="https://kotonote.availability-calendar.workers.dev/"><img src="./assets/rizuno-name.svg" width="34%" alt="Rizuno ↗"></a><a href="https://github.com/minoru-s/voice-transcriber" title="Rizuno source code"><img src="./assets/code-link.svg" width="13%" alt="Rizuno source code"></a><br>
+<a href="https://minoru-s.github.io/mocap/"><img src="./assets/mocap-caption.svg" width="47%" alt="Replay robot motion in 3D and measure jumps from OptiTrack CSV files."></a>&emsp;<a href="https://kotonote.availability-calendar.workers.dev/"><img src="./assets/rizuno-caption.svg" width="47%" alt="Transcribe Japanese and English speech and export subtitles in your browser."></a><br>
+<img src="./assets/more-tools.svg" width="96%" alt="More tools"><br>
+<a href="https://minoru-s.github.io/pdf-injection-detector/"><img align="middle" src="./assets/pdfender-tool.svg" width="83%" alt="PDFender — Find hidden text in PDFs, even behind images."></a><a href="https://github.com/minoru-s/pdf-injection-detector" title="PDFender source code"><img align="middle" src="./assets/code-link.svg" width="13%" alt="PDFender source code"></a><br>
+<a href="https://minoru-s.github.io/mapping-plus/"><img align="middle" src="./assets/mapping-tool.svg" width="83%" alt="Mapping Plus — View GPS heatmaps, remove outliers and merge backups."></a><a href="https://github.com/minoru-s/mapping-plus" title="Mapping Plus source code"><img align="middle" src="./assets/code-link.svg" width="13%" alt="Mapping Plus source code"></a>
+</p>
 
-<h2 align="center">Recent activity</h2>
-<p align="center"><sub>PUBLIC REPOSITORIES · REFRESHED DAILY</sub></p>
+<details>
+<summary><strong>Research &amp; background</strong></summary>
+
+My research in the [Hasegawa Lab](https://minoru-s.github.io/portfolio/en/research/) focuses on simulation.
+
+At Chuo University, I worked on small robots for lunar exploration in the Kunii Lab. I designed and 3D-printed parts, ran experiments and built Mocap Plus to analyze the results. It cut my analysis time from about 20 minutes to 20 seconds per trial.
+
+I also experiment with [3D Gaussian Splatting](https://github.com/minoru-s/3dgs) to reconstruct scenes from photos and video.
+
+</details>
+
+<div align="center">
 
 <!-- recent:start -->
-<table>
-<tr>
-<td width="72" align="center"><sub>REPO</sub></td>
-<td><strong><a href="https://github.com/minoru-s/voice-transcriber">voice-transcriber</a></strong><br><sub>Kotonote — In-browser Japanese and English transcription with Whisper and local history.</sub></td>
-<td width="105" align="right"><sub>UPDATED</sub><br><code>2026-12-18</code></td>
-</tr>
-<tr>
-<td width="72" align="center"><sub>REPO</sub></td>
-<td><strong><a href="https://github.com/minoru-s/availability-calendar">availability-calendar</a></strong><br><sub>日程調整用の空き状況カレンダー</sub></td>
-<td width="105" align="right"><sub>UPDATED</sub><br><code>2026-11-12</code></td>
-</tr>
-<tr>
-<td width="72" align="center"><a href="https://minoru-s.github.io/portfolio/en/"><img src="https://raw.githubusercontent.com/minoru-s/portfolio/f53efcdd7689cc64a44bfe802b5bffcedc596c5c/portfolio-src/public/favicon.svg" width="48" height="48" alt="Open portfolio"></a></td>
-<td><strong><a href="https://github.com/minoru-s/portfolio">portfolio</a></strong><br><sub>ポートフォリオサイト</sub><br><a href="https://minoru-s.github.io/portfolio/en/"><img src="./assets/status-live-v1.svg" height="24" alt="Launch live app"></a></td>
-<td width="105" align="right"><sub>UPDATED</sub><br><code>2026-10-08</code></td>
-</tr>
-<tr>
-<td width="72" align="center"><sub>REPO</sub></td>
-<td><strong><a href="https://github.com/minoru-s/mocap">mocap</a></strong><br><sub>モーションキャプチャによるロボットのモーションデータを素早く詳細に解析できるWebアプリ</sub></td>
-<td width="105" align="right"><sub>UPDATED</sub><br><code>2026-10-06</code></td>
-</tr>
-</table>
+<sub>Recently updated &nbsp; · &nbsp; <a href="https://github.com/minoru-s/portfolio">Portfolio</a> &nbsp; · &nbsp; <a href="https://github.com/minoru-s/mocap">Mocap Plus</a> &nbsp; · &nbsp; <a href="https://github.com/minoru-s/voice-transcriber">Rizuno</a> &nbsp; · &nbsp; <a href="https://github.com/minoru-s/availability-calendar">Availability Calendar</a></sub>
 <!-- recent:end -->
 
-<a href="#applications"><img src="./assets/section-flow-aurora-v1.svg" width="100%" alt=""></a>
-
-<h2 align="center">Applications</h2>
-<p align="center"><sub>BROWSER-NATIVE TOOLS · CLICK AN ICON TO LAUNCH</sub></p>
-
-<p align="center">
-<a href="https://minoru-s.github.io/pdf-injection-detector/"><img src="./assets/app-tile-pdfender-v2.png" width="108" alt="Launch PDFender"></a>&ensp;
-<a href="https://minoru-s.github.io/mapping-plus/"><img src="./assets/app-tile-mapping-v2.png" width="108" alt="Launch Mapping Plus"></a>&ensp;
-<a href="https://minoru-saito-chuo.github.io/mocap/"><img src="./assets/app-tile-mocap-v2.png" width="108" alt="Launch Mocap Plus"></a>&ensp;
-<a href="https://minoru-s.github.io/yurutask/"><img src="./assets/app-tile-yurutask-v2.png" width="108" alt="Launch YuruTask"></a>&ensp;
-<a href="https://minoru-s.github.io/bib-generator"><img src="./assets/app-tile-bibgenerator-v2.png" width="108" alt="Launch BibGenerator"></a>&ensp;
-<a href="https://minoru-s.github.io/portfolio/en/"><img src="./assets/app-tile-portfolio-v2.png" width="108" alt="Open portfolio"></a>
-</p>
-
-<a href="#in-the-lab"><img src="./assets/section-flow-lab-v1.svg" width="100%" alt=""></a>
-
-<h2 align="center">In the lab</h2>
-<p align="center"><sub>CURRENT RESEARCH LENSES</sub></p>
-
-<a href="https://minoru-s.github.io/portfolio/en/research/"><img src="./assets/lab-symbols-v1.svg" width="100%" alt=""></a>
-
-<p align="center">
-<a href="https://minoru-s.github.io/portfolio/en/research/"><strong>Haptics / VR / AR</strong></a><br>
-<sub>Human–computer interaction through touch, space, and perception.</sub><br><br>
-<a href="https://minoru-s.github.io/portfolio/en/research/"><strong>Spatial computing</strong></a><br>
-<sub>Small experiments around Gaussian splatting and spatial interfaces.</sub><br><br>
-<a href="https://minoru-s.github.io/portfolio/en/research/"><strong>Robotics</strong></a><br>
-<sub>Prototyping, simulation, field tests, and motion-capture analysis.</sub>
-</p>
-
-<p align="center">
-<a href="https://github.com/minoru-s/mocap"><kbd>Mocap Plus · source ↗</kbd></a>&nbsp;
-<a href="https://github.com/minoru-s/3dgs"><kbd>3DGS Lab · experiments ↗</kbd></a>&nbsp;
-<a href="https://minoru-s.github.io/portfolio/en/research/"><kbd>Research case studies ↗</kbd></a>
-</p>
-
-<a href="#background"><img src="./assets/section-flow-cyan-v1.svg" width="100%" alt=""></a>
-
-<h2 align="center">Background</h2>
-<p align="center"><sub>AFFILIATIONS · EXPERIENCE · TOOLBOX</sub></p>
-
-<a href="#trajectory"><img src="./assets/background-trajectory-v2.svg" width="100%" alt=""></a>
-
-<h3 align="center">Trajectory</h3>
-<p align="center"><sub>FROM PHYSICAL SYSTEMS TO HUMAN–COMPUTER INTERACTION</sub></p>
-
-<table width="100%">
-<tr>
-<td width="128" align="center"><code>NOW</code><br><sub>2026.04 —</sub></td>
-<td width="872"><strong>Institute of Science Tokyo</strong><br><sub>Master's student · Hasegawa Laboratory<br>Haptics, VR / AR, and interfaces that connect perception with physical systems.</sub></td>
-</tr>
-<tr>
-<td width="128" align="center"><code>LAB</code><br><sub>2025.04 — 2026.03</sub></td>
-<td width="872"><strong>Chuo University · Kunii Laboratory</strong><br><sub>Robotics research developed through prototyping, simulation, and motion-capture analysis.</sub></td>
-</tr>
-<tr>
-<td width="128" align="center"><code>FOUNDATION</code><br><sub>2022.04 — 2026.03</sub></td>
-<td width="872"><strong>Electrical, Electronic and Communication Engineering</strong><br><sub>Lunar exploration rovers and multi-robot systems for unknown environments.</sub></td>
-</tr>
-</table>
-
-<h3 align="center">Working set</h3>
-<p align="center"><sub>THE SAME LOOP, ACROSS SOFTWARE AND PHYSICAL PROTOTYPES</sub></p>
-
-<table width="100%">
-<tr>
-<td width="116" align="center"><strong>01</strong><br><sub>BUILD</sub></td>
-<td width="884"><code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>C / C#</code> <code>MATLAB</code> <code>R</code><br><sub>Research software and browser-native tools.</sub></td>
-</tr>
-<tr>
-<td width="116" align="center"><strong>02</strong><br><sub>PROTOTYPE</sub></td>
-<td width="884"><code>Unity</code> <code>Fusion 360</code> <code>Raspberry Pi</code> <code>Arduino</code> <code>3D printing</code><br><sub>Fast movement from an interaction idea to something testable.</sub></td>
-</tr>
-<tr>
-<td width="116" align="center"><strong>03</strong><br><sub>MEASURE</sub></td>
-<td width="884"><code>OptiTrack / Motive</code> <code>Haptics</code> <code>VR / AR</code><br><sub>Close the loop with motion, perception, and field observations.</sub></td>
-</tr>
-</table>
-
-<p align="center"><code>OBSERVE → PROTOTYPE → TEST → SHIP</code><br><sub>I build tools that make physical-world data easier to see, test, and use.</sub></p>
+</div>
